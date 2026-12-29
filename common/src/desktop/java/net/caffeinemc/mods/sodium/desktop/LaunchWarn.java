@@ -43,7 +43,7 @@ public class LaunchWarn {
                     "</p>" +
                     "</body>" +
                     "</html>";
-    public static final String WINDOW_TITLE = "Sodium";
+    public static final String WINDOW_TITLE = "Better Sodium";
 
     public static void main(String[] args) {
         if (GraphicsEnvironment.isHeadless()) {

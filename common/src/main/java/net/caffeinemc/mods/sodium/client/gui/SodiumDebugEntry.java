@@ -19,7 +19,7 @@ import java.lang.ref.WeakReference;
  * It holds a weak reference to the {@link DebugScreenDisplayer} that it was last displayed with. It will skip supplying debug facts if they have already been supplied to the same displayer by another instance of this class that has priority.
  */
 public class SodiumDebugEntry implements DebugScreenEntry {
-    private static final DebugGroup DEBUG_GROUP = DebugGroup.Builder.titled("Sodium").withPreferredColumn(DebugColumn.Side.RIGHT).build();
+    private static final DebugGroup DEBUG_GROUP = DebugGroup.Builder.titled("Better Sodium").withPreferredColumn(DebugColumn.Side.RIGHT).build();
     private final boolean verbose;
     private final SodiumDebugEntry givePriorityTo;
     private WeakReference<DebugScreenDisplayer> displayer = null;

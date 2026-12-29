@@ -22,7 +22,7 @@ class GraphicsDriverChecks {
                 var installedVersionString = installedVersion.toString();
 
                 PlatformHelper.showCriticalErrorAndClose(pWindow,
-                        "Sodium Renderer - Unsupported Driver",
+                        "Better Sodium Renderer - Unsupported Driver",
                         """
                                 The game failed to start because the currently installed Intel Graphics Driver is not \
                                 compatible.
@@ -44,7 +44,7 @@ class GraphicsDriverChecks {
                         .toString();
 
                 PlatformHelper.showCriticalErrorAndClose(pWindow,
-                        "Sodium Renderer - Unsupported Driver",
+                        "Better Sodium Renderer - Unsupported Driver",
                         """
                                 The game failed to start because the currently installed NVIDIA Graphics Driver is not \
                                 compatible.

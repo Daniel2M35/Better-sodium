@@ -6,7 +6,7 @@ license = "Polyform-Shield-1.0.0"
 modId = "sodium"
 
 version = "${version}"
-displayName = "Sodium"
+displayName = "Better Sodium"
 
 iconFile = "sodium-icon.png" #optional
 
@@ -15,7 +15,7 @@ authors = "JellySquid (jellysquid3), IMS212"
 credits = "bytzo, PepperCode1, FlashyReese, altrisi, Grayray75, Madis0, Johni0702, comp500, coderbot16, Moulberry, MCRcortex, Altirix, embeddedt, pajicadvance, Kroppeb, douira, burgerindividual, TwistedZero, Leo40Git, haykam821, muzikbike"
 
 description = '''
-Sodium is a powerful rendering engine for Minecraft which improves frame rates and reduces lag spikes.
+Better Sodium is a powerful rendering engine for Minecraft which improves frame rates and reduces lag spikes.
 '''
 
 [modproperties.sodium]
@@ -33,11 +33,26 @@ config = "sodium-frapi.mixins.json"
 requiredMods = ["fabric_renderer_api_v1"]
 
 [[dependencies.sodium]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.sodium]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.1.2.10-beta,)"
+versionRange = "[26.4.1,)"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.sodium]]
+modId = "iris"
+type = "optional"
+reason = "Optional integration: Iris shader support is detected automatically at runtime."
+versionRange = "[1.12.1,)"
+ordering = "NONE"
+side = "CLIENT"
 
 [[dependencies.sodium]]
 modId = "embeddium"

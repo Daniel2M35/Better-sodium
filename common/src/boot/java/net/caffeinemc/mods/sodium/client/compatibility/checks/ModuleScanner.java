@@ -97,7 +97,7 @@ public class ModuleScanner {
         }
 
         if (version == null || !isRTSSCompatible(version)) {
-            MessageBox.showMessageBox(pWindow, MessageBox.IconType.ERROR, "Sodium Renderer",
+            MessageBox.showMessageBox(pWindow, MessageBox.IconType.ERROR, "Better Sodium Renderer",
                     """
                             You appear to be using an older version of RivaTuner Statistics Server (RTSS) which is not compatible with Sodium.
                             
@@ -121,7 +121,7 @@ public class ModuleScanner {
     }
 
     private static void checkASUSGpuTweakIII(long pWindow) {
-        MessageBox.showMessageBox(pWindow, MessageBox.IconType.ERROR, "Sodium Renderer",
+        MessageBox.showMessageBox(pWindow, MessageBox.IconType.ERROR, "Better Sodium Renderer",
                 """
                         ASUS GPU Tweak III is not compatible with Minecraft, and causes extreme performance issues and severe graphical corruption when used with Minecraft.
                         

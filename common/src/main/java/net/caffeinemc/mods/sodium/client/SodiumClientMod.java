@@ -22,7 +22,7 @@ import java.io.IOException;
 
 public class SodiumClientMod {
     private static SodiumOptions OPTIONS;
-    private static final Logger LOGGER = LoggerFactory.getLogger("Sodium");
+    private static final Logger LOGGER = LoggerFactory.getLogger("Better Sodium");
     public static final ResourceKey<DebugScreenEntry> SODIUM_DEBUG_ENTRY_FULL = key(Identifier.fromNamespaceAndPath("sodium", "debug_full"));
     public static final ResourceKey<DebugScreenEntry> SODIUM_DEBUG_ENTRY_REDUCED = key(Identifier.fromNamespaceAndPath("sodium", "debug_reduced"));
     public static final ResourceKey<DebugScreenEntry> SODIUM_DEBUG_ENTRY_BUFFER_ARENA = key(Identifier.fromNamespaceAndPath("sodium", "buffer_arena"));

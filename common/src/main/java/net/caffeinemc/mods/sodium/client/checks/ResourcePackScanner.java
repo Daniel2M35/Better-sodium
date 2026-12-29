@@ -175,6 +175,15 @@ public class ResourcePackScanner {
     }
 
     private static boolean isExternalResourcePack(PackResources pack) {
+        // Ignore built-in game, mod, and loader packs. Some loaders expose these through
+        // PathPackResources / OverlayedPackResources (e.g. NeoForge's "mod/neoforge" pack),
+        // which would otherwise be falsely reported as an incompatible user resource pack.
+        var id = pack.packId();
+        if (id.equals("vanilla") || id.equals("minecraft")
+                || id.startsWith("mod/") || id.startsWith("builtin/") || id.startsWith("fabric/")) {
+            return false;
+        }
+
         return pack instanceof PathPackResources || pack instanceof FilePackResources || pack instanceof OverlayedPackResources;
     }
 

@@ -55,7 +55,7 @@ public class ConfigCorruptedScreen extends Screen {
     public void extractRenderState(GuiGraphicsExtractor graphics) {
         super.extractRenderState(graphics);
 
-        graphics.text(this.font, Component.literal("Sodium Renderer"), 32, 32, Colors.FOREGROUND);
+        graphics.text(this.font, Component.literal("Better Sodium Renderer"), 32, 32, Colors.FOREGROUND);
         graphics.text(this.font, Component.translatable("sodium.console.corrupt_config.message.title"), 32, 48, 0xFFFF0000);
 
         var lines = Arrays.stream(Component.translatable("sodium.console.corrupt_config.message.body").getString().split("\n"))

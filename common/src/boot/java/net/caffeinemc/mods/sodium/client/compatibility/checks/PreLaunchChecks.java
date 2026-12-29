@@ -106,7 +106,7 @@ public class PreLaunchChecks {
                 .replace("###REQUIRED_VERSION###", REQUIRED_LWJGL_VERSION)
                 .replace("###ADVICE_STRING###", advice);
 
-        PlatformHelper.showCriticalErrorAndClose(MemoryUtil.NULL, "Sodium Renderer - Unsupported LWJGL", message,
+        PlatformHelper.showCriticalErrorAndClose(MemoryUtil.NULL, "Better Sodium Renderer - Unsupported LWJGL", message,
                 "https://link.caffeinemc.net/help/sodium/runtime-issue/lwjgl3/gh-2561");
     }
 
